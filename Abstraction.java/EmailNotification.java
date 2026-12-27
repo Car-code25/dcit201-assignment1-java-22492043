@@ -1,3 +1,4 @@
+//Carmichael Ntim        //22492043             //Question 4
 public class EmailNotification extends Notification implements Schedulable{
     EmailNotification(String recipient, String message){
         super(recipient, message);
